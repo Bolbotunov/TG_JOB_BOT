@@ -1,0 +1,14 @@
+{
+  "name": "tg-job-bot",
+  "version": "1.0.0",
+  "description": "Автоматизированная система мониторинга вакансий для React-разработчика. Управление через Telegram-бота.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --experimental-test-coverage --test"
+  },
+  "keywords": ["hh.ru", "telegram", "jobs", "react"],
+  "author": "",
+  "license": "ISC"
+}
