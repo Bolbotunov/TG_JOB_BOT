@@ -7,7 +7,7 @@
     { "src": "/api/(.*)", "dest": "/api/$1" }
   ],
   "functions": {
-    "api/scrape.js": { "maxDuration": 30 },
+    "api/scrape.js": { "maxDuration": 10 },
     "api/bot.js": { "maxDuration": 10 }
   }
 }
