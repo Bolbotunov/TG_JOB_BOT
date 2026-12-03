@@ -8,7 +8,16 @@
     "start": "node index.js",
     "test": "node --experimental-test-coverage --test"
   },
-  "keywords": ["hh.ru", "telegram", "jobs", "react"],
+  "keywords": [
+    "hh.ru",
+    "telegram",
+    "jobs",
+    "react"
+  ],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "telegraf": "^4.16.3"
+  }
 }
