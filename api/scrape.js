@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Vercel Serverless Function — Периодический парсинг hh.ru
  * Вызывается cron-job.org раз в N часов.
  * GET /api/scrape

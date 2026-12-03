@@ -1,4 +1,4 @@
-﻿-- Таблица вакансий
+-- Таблица вакансий
 CREATE TABLE IF NOT EXISTS vacancies (
   id BIGSERIAL PRIMARY KEY,
   hh_id TEXT UNIQUE NOT NULL,              -- ID вакансии на hh.ru

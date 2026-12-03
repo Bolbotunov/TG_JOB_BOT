@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Vercel Serverless Function — Telegram Webhook
  * POST /api/bot
  */

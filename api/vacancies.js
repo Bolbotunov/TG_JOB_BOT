@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Vercel Serverless Function — Получение вакансий для дашборда
  * GET /api/vacancies?location=Минск&experience=between1And3&remote=true&since=2026-12-01
  */
