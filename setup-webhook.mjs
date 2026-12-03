@@ -1,10 +1,11 @@
+import "dotenv/config";
 ﻿/**
  * Скрипт для установки Webhook (запустить один раз после деплоя).
- * Использование: node setup-webhook.js https://твой-проект.vercel.app
+ * Использование: node setup-webhook.mjs https://твой-проект.vercel.app
  */
 const webhookUrl = process.argv[2];
 if (!webhookUrl) {
-  console.error('Укажите URL: node setup-webhook.js https://твой-проект.vercel.app');
+  console.error('Укажите URL: node setup-webhook.mjs https://твой-проект.vercel.app');
   process.exit(1);
 }
 
